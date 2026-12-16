@@ -1,0 +1,7 @@
+.env
+credentials/*
+!credentials/.gitkeep
+node_modules/
+dist/
+screenshots/*
+!screenshots/.gitkeep
