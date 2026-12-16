@@ -6,7 +6,7 @@
 
 - **อ่าน Test Case แบบคัดกรอง:** เชื่อมต่อกับแท็บ `TestCases` (ค่าเริ่มต้น) ผ่าน Google Service Account แล้วเลือกเฉพาะแถวที่ `Run Flag` เป็น `YES` พร้อมเก็บหมายเลขแถวเดิมเพื่ออัปเดตผล
 - **แปลง Test Case เป็น Playwright actions:** ส่งรายละเอียด Test Case และ Interactive Elements ที่พบในหน้าเว็บให้ Gemini สร้างลำดับคำสั่ง JSON รองรับ `goto`, `fill`, `click`, `selectOption`, `assertUrl`, `assertText` และ `assertNotVisible`
-- **รันทดสอบบนเบราว์เซอร์จริง:** ใช้ Playwright เปิด Chromium และทำงานตาม action ที่ AI สร้าง โดยรองรับการเตรียมสถานะล็อกอินสำหรับเคสที่ต้องเข้าสู่ระบบ
+- **รันทดสอบบนเบราว์เซอร์จริงให้เห็น:** ใช้ Playwright เปิด Chromium และทำงานตาม action ที่ AI สร้าง โดยรองรับการเตรียมสถานะล็อกอินสำหรับเคสที่ต้องเข้าสู่ระบบ
 - **บันทึกหลักฐานและวิเคราะห์เมื่อไม่ผ่าน:** เมื่อเกิดข้อผิดพลาด Runner จะพยายามบันทึก screenshot ลง `screenshots/` และส่งข้อความ error พร้อมภาพให้ Gemini ช่วยสรุปสาเหตุเบื้องต้น
 - **อัปเดตผลกลับ Google Sheets:** เขียน `Status` (`PASS`/`FAIL`), `Actual Result`, `AI Root Cause`, `Evidence Link` และเวลาเรียกใช้ล่าสุดกลับลงแถวเดิม หากแท็บ `Summary` ในชีตตั้งสูตรอ้างอิงผลเหล่านี้ไว้ สูตรจะคำนวณยอดและ Pass Rate ตามข้อมูลที่อัปเดต
 
